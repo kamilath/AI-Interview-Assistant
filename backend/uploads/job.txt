@@ -1,0 +1,50 @@
+Job Title: Data Analyst Intern
+
+Company: ABC Technologies
+
+Location: Chennai, Tamil Nadu
+
+Job Type: Internship
+
+Job Description:
+
+We are looking for a motivated Data Analyst Intern to join our team. The candidate should be passionate about data analysis, problem-solving, and creating meaningful insights from data.
+
+Responsibilities:
+- Analyze datasets and generate reports
+- Create dashboards and visualizations
+- Work with teams to understand business requirements
+- Perform data cleaning and preprocessing
+- Assist in automation of reporting tasks
+- Present findings clearly
+
+Required Skills:
+- Python
+- SQL
+- Excel
+- Data Visualization
+- Problem Solving
+- Communication Skills
+
+Preferred Skills:
+- Power BI or Tableau
+- Pandas and NumPy
+- Basic Machine Learning
+- Statistics knowledge
+
+Eligibility:
+- B.Tech/B.E or related degree
+- Final year students can apply
+
+Interview Process:
+1. Resume Screening
+2. Technical Interview
+3. HR Interview
+
+Sample Technical Areas:
+- SQL Joins
+- Python Basics
+- Pandas DataFrame
+- Data Cleaning
+- Excel Functions
+- Statistics Basics
